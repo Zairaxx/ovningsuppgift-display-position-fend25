@@ -1,26 +1,49 @@
 /* Add Question 1 CSS below: */
 .color-word {
-    
+    color:red;
 }
   
   /* Add Question 2 CSS below: */
   
+  .a {
+    color:red;
+  }
+
+  .b {
+    color:orange;
+  }
+
+  .c {
+    color:yellow;
+  }
+
+  .d {
+    color:green;
+  }
+
+  .e {
+    color:blue;
+  }
+
   /* Question 3/4 */
   .highlight-me {
     color: black;
     font-size: 16px;
+    background:yellow;
   }
   
   /* Question 5 */
   .side-by-side {
+    display:inline-block;
     width: 120px;
     height: 70px;
     background-color: black;
-    margin: 10px;
+    margin: 0;
   }
   
   /* Question 6 */
   .gone {
+    display:none;
     background-color: lightgrey;
     color: grey;
     font-size: 30px;
@@ -31,6 +54,7 @@
   .increase-orange {
     background-color: orange;
     display: inline-block;
+    padding:8px;
   }
   
   /* Question 8 */
@@ -38,6 +62,7 @@
     background-color: green;
     width: 200px;
     height: 20px;
+    margin-bottom:5px;
   }
   
   /* Question 9 */
@@ -45,6 +70,12 @@
     background-color: black;
     color: white;
     text-decoration: none;
+    padding: 4px 8px;
+    border-radius:4px;
+    margin:0 8px;
+  }
+  .user-friendly:hover {
+    background-color:grey;
   }
   
   /* Question 10 */
@@ -56,6 +87,7 @@
   }
   .center-me {
     display: inline-block;
+    line-height:100px;
   }
   
   /* Question 11 */
@@ -63,10 +95,20 @@
     width: 200px;
     height: 60px;
     background-color: green;
+    position:relative;
+    /* right:50px; */
+    left:-50px;
+    top:-50px;
+    /* bottom:50px; */
+    z-index:-1;
+
   }
   
   /* Question 12 */
   .fixed-btn {
+    position:fixed;
+    top:10px;
+    right:10px;
     background-color: pink;
     width: 130px;
     padding: 20px;
@@ -80,6 +122,9 @@
     background-color: #bb00ff;
     width: 200px;
     height: 100px;
+    top:20px;
+    left:40px;
+    /* position: relative; */
   }
   
   /* Question 14 */
@@ -87,8 +132,12 @@
     width: 200px;
     height: 50px;
     background-color: grey;
+    display:inline-block;
   }
   .move-me {
+    position:relative;
+    right:30px;
+    bottom:30px;
     width: 220px;
     height: 60px;
     background-color: blue;
@@ -103,9 +152,12 @@
     height: 260px;
   }
   .smaller-div {
+    position:relative;
     background-color: purple;
     width: 200px;
     height: 200px;
+    top:-230px;
+    left:30px;
   }
   
   /* Question 17 */
@@ -120,8 +172,8 @@
     width: 50px;
     height: 50px;
     position: absolute;
-    bottom: 0px;
-    right: 0px;
+    top: 125px;
+    right: 125px;
   }
   
   /* Question 20 */
